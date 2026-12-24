@@ -8,3 +8,5 @@ DDR_CONFIG ?= lpddr5_8gb_4266mbps_train_timing
 OBJS  += $(OUT)/$(DDR_CONFIG).o
 
 VPATH += boards/$(SOM)/ddr
+
+FLAGS += -DOEI_DDR_CONFIG=\"$(DDR_CONFIG)\"
